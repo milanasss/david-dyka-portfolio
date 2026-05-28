@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>David Dyka | Aerospace Engineering Portfolio</title>
+    <meta
+      name="description"
+      content="David Dyka is an Aerospace Engineering student at RPI focused on mechanical design, manufacturing, automation, and hands-on prototyping."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="cursor-glow" aria-hidden="true"></div>
+    <header class="site-header">
+      <a href="index.html#top" class="brand" aria-label="David Dyka home">
+        <span class="brand-mark">DD</span>
+        <span>David Dyka</span>
+      </a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="about.html">About</a>
+        <a href="index.html#experience">Experience</a>
+        <a href="index.html#projects">Projects</a>
+        <a href="index.html#skills">Skills</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a class="nav-resume" href="resume.html">Resume</a>
+    </header>
+
+    <main id="top">
+      <section class="hero section-shell">
+        <div class="hero-copy">
+          <p class="eyebrow">Rensselaer Polytechnic Institute - Expected May 2027</p>
+          <h1>David Dyka</h1>
+          <p class="hero-statement">
+            Aerospace Engineering Student
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="resume.html">
+              <span>Download Resume</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 3v11m0 0 4-4m-4 4-4-4M5 21h14" />
+              </svg>
+            </a>
+            <a class="button secondary" href="#projects">View Projects</a>
+          </div>
+          <div class="hero-metrics" aria-label="Profile highlights">
+            <span>CAD</span>
+            <span>DFM</span>
+            <span>CNC</span>
+            <span>Robotics</span>
+          </div>
+        </div>
+
+        <div class="hero-visual" data-tilt>
+          <img src="assets/about/david-portrait.png" alt="Portrait of David Dyka" />
+          <canvas id="orbitCanvas" aria-hidden="true"></canvas>
+        </div>
+      </section>
+
+      <section class="intro section-shell" id="about">
+        <div>
+          <h2>Engineering Focus</h2>
+        </div>
+        <p>
+          David is pursuing a B.S. in Aerospace Engineering at RPI, expected May 2027.
+          His work connects mechanical design, shop-floor practicality, automation, and
+          prototype-driven problem solving across internships, research, and independent
+          builds.
+        </p>
+      </section>
+
+      <section class="experience section-shell" id="experience">
+        <div class="section-heading">
+          <h2>Experience</h2>
+        </div>
+        <div class="timeline">
+          <article class="experience-card reveal">
+            <img src="assets/experience/atlas-copco.png" alt="Atlas Copco logo" />
+            <div>
+              <span class="role-type">Internship</span>
+              <h3>Manufacturing Engineering Intern</h3>
+              <p class="org">Atlas Copco</p>
+              <p>
+                Supporting manufacturing engineering work through production support,
+                process improvement, mechanical troubleshooting, and implementation in an
+                industrial environment.
+              </p>
+            </div>
+          </article>
+          <article class="experience-card reveal">
+            <img src="assets/experience/polymathic.jpg" alt="Polymathic Innovations logo" />
+            <div>
+              <span class="role-type">Internship</span>
+              <h3>Manufacturing / Mechanical Engineering Experience</h3>
+              <p class="org">Polymathic Innovations</p>
+              <p>
+                Contributed to practical mechanical design and manufacturing projects,
+                moving ideas through development, prototyping, and build-ready problem
+                solving.
+              </p>
+            </div>
+          </article>
+          <article class="experience-card reveal">
+            <img src="assets/experience/rpi-logo.jpg" alt="Rensselaer Polytechnic Institute logo" />
+            <div>
+              <span class="role-type">Research</span>
+              <h3>Undergraduate Researcher</h3>
+              <p class="org">Aerosol Jet Printing</p>
+              <p>
+                Working with advanced manufacturing and controlled material deposition,
+                connecting process development with precision engineering research.
+              </p>
+              <a class="learn-more" href="projects/aerosol-jet-printing.html">Learn more</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="projects section-shell" id="projects">
+        <div class="section-heading split">
+          <div>
+            <h2>Recent Projects</h2>
+          </div>
+          <div class="filter-row" aria-label="Project filters">
+            <button class="filter-button active" data-filter="all">All</button>
+            <button class="filter-button" data-filter="mechanical">Mechanical</button>
+            <button class="filter-button" data-filter="research">Research</button>
+            <button class="filter-button" data-filter="electronics">Electronics</button>
+          </div>
+        </div>
+
+        <div class="project-grid">
+          <a class="project-card reveal" href="projects/snack-launcher.html" data-category="mechanical" data-tilt>
+            <img
+              class="project-cover-image"
+              src="assets/projects/snack-launcher/snack-launcher.jpg"
+              alt="Snack Launcher prototype render"
+            />
+            <div class="project-content">
+              <p class="project-label">Mechanical prototype</p>
+              <h3>Snack Launcher</h3>
+              <p>
+                A mechanical launch system from concept to functional hardware in a
+                10-person engineering team.
+              </p>
+              <div class="tags">
+                <span>CAD</span><span>Prototyping</span><span>Testing</span>
+              </div>
+            </div>
+          </a>
+
+          <a class="project-card reveal" href="projects/reverse-camera-wiper.html" data-category="mechanical" data-tilt>
+            <div class="project-photo-pair">
+              <img src="assets/projects/reverse-camera-wiper/photo-1.jpg" alt="Reverse Camera Wiper CAD model view" />
+              <img src="assets/projects/reverse-camera-wiper/photo-2.jpg" alt="Reverse Camera Wiper mounted on rear camera" />
+            </div>
+            <div class="project-content">
+              <p class="project-label">Mechanism design</p>
+              <h3>Reverse Camera Wiper</h3>
+              <p>
+                A rear camera cleaning mechanism integrating mechanical design and
+                embedded electronics.
+              </p>
+              <div class="tags">
+                <span>DFM</span><span>Mechanisms</span><span>Fabrication</span>
+              </div>
+            </div>
+          </a>
+
+          <a class="project-card reveal" href="projects/aerosol-jet-printing.html" data-category="research" data-tilt>
+            <div class="project-photo-pair">
+              <img src="assets/projects/aerosol-jet-printing/photo-1.jpg" alt="Aerosol Jet Printing illuminated deposition setup" />
+              <img src="assets/projects/aerosol-jet-printing/photo-2.jpg" alt="Aerosol Jet Printing fluorescent material pattern" />
+            </div>
+            <div class="project-content">
+              <p class="project-label">Advanced manufacturing</p>
+              <h3>Aerosol Jet Printing</h3>
+              <p>
+                Research developing physically unclonable material signatures through
+                controlled deposition.
+              </p>
+              <div class="tags">
+                <span>Research</span><span>Manufacturing</span><span>Materials</span>
+              </div>
+            </div>
+          </a>
+
+          <a class="project-card reveal" href="projects/plant-monitor.html" data-category="electronics" data-tilt>
+            <img
+              class="project-cover-image"
+              src="assets/projects/plant-monitor/plant-monitor.jpg"
+              alt="Plant Monitor prototype with plant and sensor hardware"
+            />
+            <div class="project-content">
+              <p class="project-label">Automation build</p>
+              <h3>Plant Monitor</h3>
+              <p>
+                A multi-sensor environmental monitoring system with real-time data
+                visualization.
+              </p>
+              <div class="tags">
+                <span>Arduino</span><span>Python</span><span>Sensors</span>
+              </div>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <section class="archive section-shell" id="additional-builds">
+        <div class="section-heading split">
+          <div>
+            <h2>Additional Builds</h2>
+          </div>
+        </div>
+        <div class="image-card-grid">
+          <article class="image-card reveal">
+            <img src="assets/builds/cannon.jpg" alt="Cannon build" />
+            <h3>Cannon</h3>
+          </article>
+          <article class="image-card reveal">
+            <img src="assets/builds/fishing-lure.jpg" alt="Fishing lure mold build" />
+            <h3>Fishing lure</h3>
+          </article>
+          <article class="image-card reveal">
+            <img src="assets/builds/razor-holder.jpg" alt="Razor holder build" />
+            <h3>Razor holder</h3>
+          </article>
+          <article class="image-card reveal">
+            <img src="assets/builds/bike-phone-mount.jpg" alt="Bike phone mount build" />
+            <h3>Bike phone mount</h3>
+          </article>
+          <article class="image-card reveal">
+            <img src="assets/builds/ski-pole-baskets.jpg" alt="Ski pole baskets build" />
+            <h3>Ski pole baskets</h3>
+          </article>
+          <article class="image-card reveal">
+            <img src="assets/builds/car-light-knob.jpg" alt="Car light knob build" />
+            <h3>Car light knob</h3>
+          </article>
+        </div>
+      </section>
+
+      <section class="skills section-shell" id="skills">
+        <div class="section-heading">
+          <h2>Skills</h2>
+        </div>
+        <div class="skill-grid">
+          <article class="skill-panel reveal">
+            <h3>Design & CAD</h3>
+            <p>CAD, Siemens NX, Fusion 360, mechanical assemblies, GD&T, DFM</p>
+          </article>
+          <article class="skill-panel reveal">
+            <h3>Manufacturing</h3>
+            <p>CNC, additive manufacturing, fabrication, machining-aware design</p>
+          </article>
+          <article class="skill-panel reveal">
+            <h3>Automation</h3>
+            <p>Robotics, MATLAB, Python, Arduino, sensors, controls-minded builds</p>
+          </article>
+          <article class="skill-panel reveal">
+            <h3>Prototyping</h3>
+            <p>Testing, iteration, documentation, troubleshooting, shop-ready execution</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="hobbies section-shell" id="hobbies">
+        <div class="hobby-card reveal">
+          <h2>Hobbies</h2>
+          <p>
+            The same hands-on curiosity shows up outside engineering: systems, motion,
+            craft, tools, weather, terrain, and the pleasure of making physical things
+            work well.
+          </p>
+        </div>
+        <div class="image-card-grid hobby-grid">
+          <article class="image-card reveal">
+            <img src="assets/hobbies/flying.jpg" alt="David in a glider plane" />
+            <h3>Flying</h3>
+          </article>
+          <article class="image-card reveal">
+            <img src="assets/hobbies/photography.jpg" alt="Aircraft photography by David" />
+            <h3>Photography</h3>
+          </article>
+          <article class="image-card reveal">
+            <img src="assets/hobbies/cars-motorcycles.jpg" alt="Kawasaki motorcycle by the water" />
+            <h3>Cars and motorcycles</h3>
+          </article>
+          <article class="image-card reveal">
+            <img src="assets/hobbies/skiing.jpg" alt="David skiing" />
+            <h3>Skiing</h3>
+          </article>
+          <article class="image-card reveal">
+            <img src="assets/hobbies/fishing.jpg" alt="David fishing" />
+            <h3>Fishing</h3>
+          </article>
+          <article class="image-card reveal">
+            <img src="assets/hobbies/woodworking.jpg" alt="Woodworking candle holder project" />
+            <h3>Woodworking</h3>
+          </article>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      <span>David Dyka</span>
+      <span>Aerospace Engineering Student - RPI</span>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

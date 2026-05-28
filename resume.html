@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Resume | David Dyka</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="cursor-glow" aria-hidden="true"></div>
+    <header class="site-header">
+      <a href="index.html#top" class="brand" aria-label="David Dyka home">
+        <span class="brand-mark">DD</span>
+        <span>David Dyka</span>
+      </a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="about.html">About</a>
+        <a href="index.html#experience">Experience</a>
+        <a href="index.html#projects">Projects</a>
+        <a href="index.html#skills">Skills</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a class="nav-resume" href="resume.html">Resume</a>
+    </header>
+
+    <main class="page-main section-shell">
+      <section class="page-hero">
+        <p class="section-kicker">Resume</p>
+        <h1>Download David Dyka's resume.</h1>
+        <p class="hero-statement">
+          The site now sends resume buttons here first, so recruiters can preview the
+          resume and download the PDF from one dedicated page.
+        </p>
+        <div class="hero-actions">
+          <a class="button primary" href="assets/David-Dyka-Resume.pdf" download>
+            <span>Download PDF</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 3v11m0 0 4-4m-4 4-4-4M5 21h14" />
+            </svg>
+          </a>
+          <a class="button secondary" href="contact.html">Contact David</a>
+        </div>
+      </section>
+
+      <section class="resume-panel reveal">
+        <h2>Resume preview</h2>
+        <p>
+          Replace <code>assets/David-Dyka-Resume.pdf</code> with the final resume file
+          and this preview plus every download button will update automatically.
+        </p>
+        <iframe class="resume-frame" src="assets/David-Dyka-Resume.pdf" title="David Dyka resume preview"></iframe>
+      </section>
+    </main>
+
+    <footer>
+      <span>David Dyka</span>
+      <span>Aerospace Engineering Student - RPI</span>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
